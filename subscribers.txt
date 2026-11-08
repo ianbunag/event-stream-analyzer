@@ -1,0 +1,4 @@
+# Repositories to receive AGENTS.md updates (owner/repo, one per line).
+ianbunag/terraform-sjsu
+ianbunag/cloud-lab
+ianbunag/ianbunag.github.io
