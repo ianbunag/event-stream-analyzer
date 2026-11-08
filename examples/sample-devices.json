@@ -1,0 +1,18 @@
+{
+  "by_severity": {
+    "CRITICAL": 1,
+    "ERROR": 2,
+    "WARN": 1,
+    "INFO": 3
+  },
+  "by_device": {
+    "thermostat-01": {
+      "total": 4,
+      "most_frequent_severity": "INFO"
+    },
+    "door-lock-07": {
+      "total": 3,
+      "most_frequent_severity": "ERROR"
+    }
+  }
+}

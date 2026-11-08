@@ -1,0 +1,18 @@
+{
+  "temperature_celsius": {
+    "count": 4,
+    "minimum": 18.5,
+    "median": 21.0,
+    "average": 21.3,
+    "maximum": 25.0,
+    "std_dev": 2.7
+  },
+  "humidity_percent": {
+    "count": 2,
+    "minimum": 40,
+    "median": 45,
+    "average": 45,
+    "maximum": 50,
+    "std_dev": 5.0
+  }
+}
