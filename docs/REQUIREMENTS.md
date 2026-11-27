@@ -14,7 +14,8 @@
   * [ ] Parse `key=value` pairs, handling double-quoted values that contain spaces. No need to handle escaped quotes inside.
   * [ ] Silently skip any malformed, corrupted, or invalid lines without halting execution.
   * [ ] Implement CLI arguments requiring `--file <filename.txt>` and accepting an optional `--outdir <directory>` (defaulting to the current directory).
-    * [ ] java -jar analyzer.jar --file events.txt --outdir results/
+    * [ ] java -jar FirstName_LastName_EventStreamAnalyzer.jar --file events.txt --outdir results/
+    * [ ] Main class must be named EventStreamAnalyzer
   * [ ] Handle missing files or CLI errors by outputting a clear error message and exiting with a non-zero code.
 * [ ] Classification and Aggregation
   * [ ] **Sensor Readings:** Group by sensor name and calculate count, minimum, median, average, maximum, and population standard deviation.
