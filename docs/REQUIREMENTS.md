@@ -12,7 +12,7 @@
   * [ ] Build a command-line application in Java 17+ that processes plain-text files using only Jackson or Gson for JSON processing and Maven or Gradle for builds.
   * [ ] Keep parsing, classification, aggregation, and output separated into distinct responsibilities without giant if/else chains.
   * [ ] Parse `key=value` pairs, handling double-quoted values that contain spaces. No need to handle escaped quotes inside.
-  * [ ] Silently skip any malformed, corrupted, or invalid lines without halting execution.
+  * [ ] Silently skip any malformed, corrupted, invalid types, or invalid lines without halting execution.
   * [ ] Implement CLI arguments requiring `--file <filename.txt>` and accepting an optional `--outdir <directory>` (defaulting to the current directory).
     * [ ] java -jar FirstName_LastName_EventStreamAnalyzer.jar --file events.txt --outdir results/
     * [ ] Main class must be named EventStreamAnalyzer
