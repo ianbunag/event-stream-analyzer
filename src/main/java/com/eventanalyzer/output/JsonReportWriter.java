@@ -18,7 +18,9 @@ public class JsonReportWriter implements ReportWriter {
     public JsonReportWriter() {
         DefaultIndenter indenter = new DefaultIndenter("  ", DefaultIndenter.SYS_LF);
         Separators separators = Separators.createDefaultInstance()
-                .withObjectNameValueSpacing(Separators.Spacing.AFTER);
+                .withObjectNameValueSpacing(Separators.Spacing.AFTER)
+                .withObjectEmptySeparator("")
+                .withArrayEmptySeparator("");
         DefaultPrettyPrinter printer = new DefaultPrettyPrinter()
                 .withSeparators(separators)
                 .withObjectIndenter(indenter)
