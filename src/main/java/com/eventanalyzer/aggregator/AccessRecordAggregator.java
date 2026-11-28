@@ -61,11 +61,11 @@ public class AccessRecordAggregator implements RecordAggregator {
             Collections.sort(sorted);
 
             Map<String, Object> decisionTimes = new LinkedHashMap<>();
-            decisionTimes.put("min", sorted.getFirst());
+            decisionTimes.put("min", sorted.get(0));
             decisionTimes.put("50_percentile", StatsUtil.nearestRankPercentile(sorted, 50));
             decisionTimes.put("90_percentile", StatsUtil.nearestRankPercentile(sorted, 90));
             decisionTimes.put("99_percentile", StatsUtil.nearestRankPercentile(sorted, 99));
-            decisionTimes.put("max", sorted.getLast());
+            decisionTimes.put("max", sorted.get(sorted.size() - 1));
 
             Map<String, Object> results = new LinkedHashMap<>();
             results.put("GRANTED", grantedCount);

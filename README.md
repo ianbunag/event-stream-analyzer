@@ -4,7 +4,7 @@ A Java 27 command-line application that parses plain-text IoT/Smart-Building eve
 
 ## Prerequisites
 
-- **Java 27**
+- **Java 17+**
 
 ## Building & Packaging
 
@@ -18,7 +18,7 @@ This produces `target/JohnIan_Bunag_EventStreamAnalyzer.jar`.
 
 ## Running Tests
 
-Run the full unit and end-to-end test suite (48 JUnit tests):
+Run the full unit and end-to-end test suite:
 
 ```bash
 ./mvnw test

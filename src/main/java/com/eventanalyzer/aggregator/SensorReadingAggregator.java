@@ -35,10 +35,10 @@ public class SensorReadingAggregator implements RecordAggregator {
 
             Map<String, Object> stats = new LinkedHashMap<>();
             stats.put("count", sorted.size());
-            stats.put("minimum", StatsUtil.roundOneDecimal(sorted.getFirst()));
+            stats.put("minimum", StatsUtil.roundOneDecimal(sorted.get(0)));
             stats.put("median", StatsUtil.roundOneDecimal(StatsUtil.median(sorted)));
             stats.put("average", StatsUtil.roundOneDecimal(StatsUtil.average(sorted)));
-            stats.put("maximum", StatsUtil.roundOneDecimal(sorted.getLast()));
+            stats.put("maximum", StatsUtil.roundOneDecimal(sorted.get(sorted.size() - 1)));
             stats.put("std_dev", StatsUtil.roundOneDecimal(StatsUtil.populationStdDev(sorted)));
             result.put(entry.getKey(), Collections.unmodifiableMap(stats));
         }
