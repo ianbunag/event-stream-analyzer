@@ -2,6 +2,8 @@
 
 A Java 27 command-line application that parses plain-text IoT/Smart-Building event logs (`key=value` pairs), classifies each record into **Sensor Readings**, **Device Events**, or **Access Records**, computes per-category aggregations, and writes pretty-printed JSON reports.
 
+**Design Document:** [docs/Design.pdf](docs/Design.pdf)
+
 ## Prerequisites
 
 - **Java 17+**
