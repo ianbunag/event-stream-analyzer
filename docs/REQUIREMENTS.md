@@ -33,6 +33,6 @@
   * [ ] Format all output JSON files with pretty-printing using 2-space indentation.
 * [ ] Submission
   * [ ] Write a minimum of 15 JUnit 5 tests covering the parser, each aggregator, and specific edge cases.
-  * [ ] Create a `README.md` containing build and run instructions, and explicitly state that the nearest-rank method is used for percentiles.
+  * [x] Create a `README.md` containing build and run instructions, and explicitly state that the nearest-rank method is used for percentiles.
   * [ ] Submit the final assignment via Canvas, including a link to your GitHub repository.
   * [ ] Ensure all work complies with the specifications listed in the Event_Stream_Analyzer_Homework_Updated.pdf file.
